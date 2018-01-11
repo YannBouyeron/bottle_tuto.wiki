@@ -1,4 +1,4 @@
-#Une première page web avec Bottle
+#Une première page web avec Bottle. 
 ------------  
 
 Bottle est un module de Python qui permet de réaliser des sites web ou applications web dynamiques.  
