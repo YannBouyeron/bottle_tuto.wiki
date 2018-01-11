@@ -1,17 +1,13 @@
-# Une première page web avec Bottle. 
-
-------------  
-
 Bottle est un module de Python qui permet de réaliser des sites web ou applications web dynamiques.  
 
 Contrairement à un site statique qui permet des échanges limités entre le serveur et votre navigateur internet (le navigateur se contente d'envoyer des requêtes destinées au serveur qui lui renvoie des réponses: les pages internet correspondant aux requêtes), un site dynamique permet un échange d'informations plus important, notamment en permettant l'envoi d'informations du navigateur vers le serveur (grâce aux formulaires) , éventuellement le stockage des ces informations dans une base de donnée gérée par le serveur hébergeant l'application, le traitement de ces informations, et la genèse d'une page internet adaptée aux requêtes de l'utilisateur.
 
-##Importer Bottle
+## Importer Bottle
 Comme tout module, Bottle peut s'importer de différentes manières, il est toutefois conseillé de l'importer de la façon suivante:
 
     from bottle import *
    
-##Une route, une page
+## Une route, une page
 Voici un exemple de code basique pour présenter le principe général de Bottle:
 
     # coding: utf-8
@@ -34,7 +30,7 @@ Quelques explications:
 - ligne 6: Le "return" renvoie une chaîne de caractères.
 - ligne 7: On lance le serveur sur l'adresse locale: http://localhost:27200 ; notre page sera accessible à l'adresse suivante: [http://localhost:27200/index](http://localhost:27200/index)
   
-##Une même page accessible depuis différentes routes
+## Une même page accessible depuis différentes routes
 
     # coding: utf-8
     from bottle import *                                             
