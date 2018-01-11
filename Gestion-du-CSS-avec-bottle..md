@@ -1,4 +1,3 @@
----
 ### Lien HTML statique / CSS.  
 
 Vous savez déjà  lier un fichier CSS à une page HTML statistique; on ajoute la balise  `<link rel="stylesheet" href="style.css" />` entre les balises `<head>` et `</head>`
